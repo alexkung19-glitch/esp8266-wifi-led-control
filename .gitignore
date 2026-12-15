@@ -1,0 +1,14 @@
+# 個人設定與憑證（切勿上傳真實密碼/token）
+config.h
+secrets.h
+
+# 二進位與壓縮檔
+*.zip
+*.docx
+*.pptx
+*.jfif
+
+# OS / 編輯器
+.DS_Store
+Thumbs.db
+.vscode/
